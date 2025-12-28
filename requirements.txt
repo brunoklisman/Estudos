@@ -1,0 +1,7 @@
+# Dependências para Script de Impressão Controlada de PDFs
+
+# Manipulação e processamento de PDFs
+PyMuPDF>=1.23.0
+
+# Suporte para impressão no Windows (apenas necessário no Windows)
+pywin32>=306; sys_platform == 'win32'
